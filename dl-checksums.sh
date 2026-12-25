@@ -43,4 +43,4 @@ dl_ver() {
     dl "$ver" "$lchecksums" windows amd64 zip
 }
 
-dl_ver "${1:-0.21.12}"
+dl_ver "${1:-1.0.0}"

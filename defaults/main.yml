@@ -1,6 +1,6 @@
 ---
 # defaults file for dagger
-dagger_ver: 0.21.12
+dagger_ver: 1.0.0
 dagger_arch_map:
   aarch64: arm64
   arm64: arm64
@@ -1715,3 +1715,19 @@ dagger_checksums:
     windows_arm64: sha256:49529c0eab434ea46c2ca8321cfd9686b26ac3abc19ced995141866fdecb7cab
     # https://github.com/dagger/dagger/releases/download/v0.21.12/dagger_v0.21.12_windows_amd64.zip
     windows_amd64: sha256:990ef9cd7050ae1a911f5dc7d4a2a6e511dd665f63935b4d0c2678ba539513c8
+  # https://github.com/dagger/dagger/releases/download/v1.0.0/checksums.txt
+  '1.0.0':
+    # https://github.com/dagger/dagger/releases/download/v1.0.0/dagger_v1.0.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:8dfffd28c0baabf663710bac76be50af1cc2a488a7ed002d01879b3ea3066643
+    # https://github.com/dagger/dagger/releases/download/v1.0.0/dagger_v1.0.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:6dde9653f8d1427c4a96bdaf9c50df3a1bf09e0058dfa0dc11bcb1cde6314d76
+    # https://github.com/dagger/dagger/releases/download/v1.0.0/dagger_v1.0.0_linux_amd64.tar.gz
+    linux_amd64: sha256:c904337c5b2bb118dfbb56531a36e927bc32310211a13550c2c23bcb2de7db9d
+    # https://github.com/dagger/dagger/releases/download/v1.0.0/dagger_v1.0.0_linux_armv7.tar.gz
+    linux_armv7: sha256:d51b9023074087140ecf39a403096c8b791718cafeb9effe3be04b5d6d2ba28a
+    # https://github.com/dagger/dagger/releases/download/v1.0.0/dagger_v1.0.0_linux_arm64.tar.gz
+    linux_arm64: sha256:3bd21392876d756babee16db158187a142f774a9c30f74a6cd04f4c5994053b0
+    # https://github.com/dagger/dagger/releases/download/v1.0.0/dagger_v1.0.0_windows_arm64.zip
+    windows_arm64: sha256:104e359045b5295d30aa3fd9edb1483f9b699f6bea28fc6dd18a5462cefd7015
+    # https://github.com/dagger/dagger/releases/download/v1.0.0/dagger_v1.0.0_windows_amd64.zip
+    windows_amd64: sha256:1906713a0aa3ed8ed44ddbeeea086215a1912df0b7ca2a8fdf887c443109d0fe
